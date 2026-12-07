@@ -10,16 +10,17 @@
     "excerpt": "A beginner-friendly approach to choosing houseplants and helping them settle into your space.",
     "path": "posts/a-simple-guide-to-indoor-plants.md",
     "sha": "222836955cb7f1565269ef9f68a5b98ba005d530",
-    "updated_at": "2026-12-07T11:04:21+08:00"
+    "updated_at": "2026-12-07T14:07:53+08:00"
   },
   {
+    "comments": false,
     "title": "My First Blog Post",
     "slug": "my-first-post",
     "date": "2026-10-27",
     "cover": "https://images.unsplash.com/photo-1499750310107-5fef28a66643",
     "excerpt": "Welcome to my blog! This is a sample post to test the Carrd Blog template.",
     "path": "posts/first-post.md",
-    "sha": "4f857fb32f2e1d85a1917cdc9e0519d23f39ccd4",
-    "updated_at": "2026-12-07T11:04:21+08:00"
+    "sha": "3ced6d22b0c74025047eda73159ef34025847b71",
+    "updated_at": "2026-12-07T14:07:53+08:00"
   }
 ]
