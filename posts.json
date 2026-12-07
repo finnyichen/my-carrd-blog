@@ -1,5 +1,18 @@
 [
   {
+    "tags": [
+      "Lifestyle"
+    ],
+    "title": "A Simple Guide to Indoor Plants",
+    "slug": "a-simple-guide-to-indoor-plants",
+    "date": "2026-11-06",
+    "cover": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=1200",
+    "excerpt": "A beginner-friendly approach to choosing houseplants and helping them settle into your space.",
+    "path": "posts/a-simple-guide-to-indoor-plants.md",
+    "sha": "222836955cb7f1565269ef9f68a5b98ba005d530",
+    "updated_at": "2026-12-07T11:04:21+08:00"
+  },
+  {
     "title": "My First Blog Post",
     "slug": "my-first-post",
     "date": "2026-10-27",
@@ -7,6 +20,6 @@
     "excerpt": "Welcome to my blog! This is a sample post to test the Carrd Blog template.",
     "path": "posts/first-post.md",
     "sha": "4f857fb32f2e1d85a1917cdc9e0519d23f39ccd4",
-    "updated_at": "2026-12-07T10:31:10+08:00"
+    "updated_at": "2026-12-07T11:04:21+08:00"
   }
 ]
